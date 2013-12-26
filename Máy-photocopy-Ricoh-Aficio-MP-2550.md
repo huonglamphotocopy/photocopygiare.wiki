@@ -1,0 +1,5 @@
+**[Ricoh Aficio MP 2550](http://www.huonglam.com.vn/may-photocopy-ricoh-aficio-mp-2550-407,d,p.html)**
+
+- Máy photocopy Ricoh Aficio MP 2550 là máy đã qua sử dụng từ các nước tiên tiến trên thế giới và vừa hết hạn bảo hành, máy còn mới từ 80% - 85%. Đây là dòng máy photocopy laser kỹ thuật số, sản xuất năm 2010 tại Châu Mỹ, Châu Âu với tiêu chuẩn và chất lượng rất cao, độ bền cực tốt.
+- Máy photocopy Ricoh Aficio MP 2550 có tốc độ 25 bản/ phút, rất thích hợp cho việc photocopy văn bản, hợp đồng, các loại giấy tờ, CMND, bằng lái xe ...
+- Máy **[photocopy ricoh](http://www.huonglam.com.vn/may-photocopy-ricoh-23,c,p.html)** Aficio MP 2550 có In mạng, Scan màu mạng hay Fax, làm tăng thêm tính năng đa năng của máy, hiệu quả trong trong công việc; có hệ thống chống kẹt giấy, chống bám mực làm tăng đáng kể năng suất làm việc của máy; có thể quản lý hàng trăm người sử dụng với hàng trăm mật mã khác nhau, giúp kiểm soát và thống kê số bản chụp của từng người sử dụng, của từng phòng ban,.. Máy photocopy **Ricoh Aficio MP 2550** là một trong những lựa chọn hàng đầu cho văn phòng của bạn.
