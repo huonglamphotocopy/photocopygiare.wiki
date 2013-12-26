@@ -9,4 +9,4 @@ Dòng sản phẩm máy photocopy **Ricoh Aficio 2352 SP** là dòng máy trắn
   + Khả năng kết nối công việc với mọi người.
   + Chức năng bảo mật mới nhất cũng được áp dụng cho dòng máy này.
 
-Các hãng photocopy nổi tiếng hiện nay: máy photocopy toshiba, máy photocopy ricoh, máy photocopy canon, máy **[photocopy sharp](http://www.huonglam.com.vn/may-photocopy-ricoh-23,c,p.html)**
+Các hãng photocopy nổi tiếng hiện nay: máy photocopy toshiba, máy photocopy ricoh, máy photocopy canon, máy **[photocopy sharp](http://www.huonglam.com.vn/may-photocopy-sharp-25,c,p.html)**
