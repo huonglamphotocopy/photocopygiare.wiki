@@ -11,6 +11,8 @@ Tính năng và thông số kỹ thuật của máy photocopy **Ricoh Aficio MP 
  - Khay giấy: 02 khay x 500 tờ, khay tay: 100 tờ
  - Chia bộ điện tử
  - Phóng to thu nhỏ 25% - 400% (từng % một)
+
 Chức năng chọn thêm của Máy photocopy Ricoh Aficio MP 5001
  - Bộ phận nạp bản gốc: ARDF DF 3010
+
 Mua **[máy photocopy](http://www.huonglam.com.vn)** Ricoh Aficio MP 5001 giá rẻ
