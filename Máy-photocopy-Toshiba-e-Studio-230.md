@@ -1,0 +1,4 @@
+**[Toshiba e-Studio 230](http://www.huonglam.com.vn/may-photocopy-toshiba-e-studio-230-122,d,p.html)**
+- Máy photocopy Toshiba e-Studio 230 là máy photocopy toshiba đã qua sử dụng từ các nước tiên tiến trên giới và vừa hết hạn bảo hành, máy còn mới từ 80% - 85%. Đây là dòng máy photocopy laser kỹ thuật số, sản xuất năm 2005 tại Châu Mỹ, Châu Âu.
+- Máy photocopy **Toshiba e-Studio 230** có tốc độ 23 bản/phút, máy thích hợp cho việc làm dịch vu, dùng trong công ty để photocopy văn bản, hợp đồng, các loại giấy tờ, CMND, bằng lái xe ...
+* Mua máy **[photocopy toshiba](http://www.huonglam.com.vn/may-photocopy-toshiba-24,c,p.html)** chính hãng, chất lượng, giá rẻ
