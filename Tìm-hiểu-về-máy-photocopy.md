@@ -1,0 +1,6 @@
+Máy photocopy là gì? **[may photocopy](http://www.huonglam.com.vn)** cho phép ta thu được những bản sao nguyên dạng của bất kỳ tài liệu nào.Chỉ cần đặt tài liệu trên bảng kính của máy và ấn một nút. Trang giấy được chiếu sang từ phía trong của máy. Một hình ảnh của trang giấy này được thu lại và tái hiện trên một tờ giấy được phủ những phần từ bột đen, những phần tử bột này gắn luôn vào từ giấy.
+
+Có 2 loại **máy photocopy** chính: Máy photocopy hoạt động theo phương thức sao chụp dùng mực khô (xerographie) sử dụng loại giấy thông thường. Máy photocopy hoạt động theo phương thức sao chụp tĩnh điện, nhất thiết phải sử dụng một loại giấy chuyên dụng.​
+
+Ngày nay loại máy photocopy sử dụng phổ biến là loại sao chụp dùng mực khô. Máy photocopy ngày nay được trang bị thêm rất nhiều công nghệ như cảm ứng, in mạng và đặc biệt sự ra đời của bộ nạp bản gốc tự động giúp chúng ta có thể sao chụp được nhiều văn bản cùng 1 lúc mà không phải lật lên lật xuống úp từng tờ vào mặt gương thủ công.
+Các hãng photocopy nổi tiếng hiện nay: máy photocopy toshiba, máy photocopy ricoh, máy photocopy canon, máy **[photocopy sharp](http://www.huonglam.com.vn/may-photocopy-sharp-25,c,p.html)**
