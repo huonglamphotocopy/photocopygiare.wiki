@@ -1,4 +1,4 @@
-# **[Ricoh Aficio MP C2051](http://www.huonglam.com.vn/may-photocopy-mau-ricoh-aficio-mp-c2051-394,d,p.html)**
+## **[Ricoh Aficio MP C2051](http://www.huonglam.com.vn/may-photocopy-mau-ricoh-aficio-mp-c2051-394,d,p.html)**
 
 Với dòng **[máy photocopy ricoh](http://www.huonglam.com.vn/may-photocopy-ricoh-23,c,p.html)** Aficio MP C2051 thì những yêu cầu đó hầu như đều được đáp ứng.
 * Chất lượng cao, màu sắc sắc nét và tiết kiệm với tốc độ lên đến 20 trang/phút.
