@@ -17,4 +17,4 @@ Tính năng và thông số kỹ thuật của Máy photocopy **Ricoh Aficio MP 
   + Kích Thước (mm):570 x 653 x 709
   + Trọng lượng (kg): 60
 
-* Mua máy **[photocopy ricoh](http://www.huonglam.com.vn/may-photocopy-ricoh-23,c,p.html)** chính hãng, chất lượng, giá rẻ!
+* Mua **[máy photocopy ricoh](http://www.huonglam.com.vn/may-photocopy-ricoh-23,c,p.html)** chính hãng, chất lượng, giá rẻ!
