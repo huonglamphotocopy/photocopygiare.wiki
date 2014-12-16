@@ -3,4 +3,4 @@ Máy photocopy là gì? **[may photocopy](http://www.huonglam.com.vn)** cho phé
 Có 2 loại **máy photocopy** chính: Máy photocopy hoạt động theo phương thức sao chụp dùng mực khô (xerographie) sử dụng loại giấy thông thường. Máy photocopy hoạt động theo phương thức sao chụp tĩnh điện, nhất thiết phải sử dụng một loại giấy chuyên dụng.​
 
 Ngày nay loại máy photocopy sử dụng phổ biến là loại sao chụp dùng mực khô. Máy photocopy ngày nay được trang bị thêm rất nhiều công nghệ như cảm ứng, in mạng và đặc biệt sự ra đời của bộ nạp bản gốc tự động giúp chúng ta có thể sao chụp được nhiều văn bản cùng 1 lúc mà không phải lật lên lật xuống úp từng tờ vào mặt gương thủ công.
-Các hãng photocopy nổi tiếng hiện nay: máy photocopy toshiba, máy photocopy ricoh, máy photocopy canon, máy **[photocopy sharp](http://www.huonglam.com.vn/may-photocopy-sharp-25,c,p.html)**
+Các hãng photocopy nổi tiếng hiện nay: máy photocopy toshiba, máy photocopy ricoh, máy photocopy canon, máy **[photocopy sharp](http://www.huonglam.com.vn/may-photocopy-sharp-50,c,p.html)**
