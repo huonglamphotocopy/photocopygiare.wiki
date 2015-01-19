@@ -1,4 +1,4 @@
-[http://www.huonglam.com.vn/may-photocopy-sharp-ar-5618d-488,d,p.html](Sharp AR-5618D)
+[Sharp AR-5618D](http://www.huonglam.com.vn/may-photocopy-sharp-ar-5618d-488,d,p.html)
 
 ![](http://www.sharp-cee.com/cps/rde/xbcr/scee/productimages/260_img-P-document-systems-AR-5618D-full-slant-960.jpg)
 
